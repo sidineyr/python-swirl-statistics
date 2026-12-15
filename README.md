@@ -1,5 +1,7 @@
 # Python Swirl
 
+**Produto educacional em fase de validação.** Para escolher entre média e mediana, abra a aula de medidas de centro, mude um valor extremo e explique qual medida descreve melhor os dados. O piloto com estudantes continua pendente.
+
 **Aprenda Python e estatística com conceitos, vídeos e desafios.**
 
 Curso gratuito para iniciantes, idealizado e dirigido pedagogicamente pelo **[professor Sidiney Rodrigues](https://github.com/sidineyr)**. A reconstrução de 8/10/2026, revisada em 12/10/2026, oferece dez módulos, do primeiro cálculo à entrega de uma análise de dados.
